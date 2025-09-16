@@ -40,7 +40,6 @@ const data = {
   navSecondary: [
     {
       title: 'Configuración',
-      url: '/',
       icon: IconSettings,
     },
   ],
@@ -56,7 +55,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
               asChild
               className="data-[slot=sidebar-menu-button]:!p-1.5"
             >
-              <a href="/">
+              <a href="/proyectos">
                 <IconInnerShadowTop className="!size-5" />
                 <span className="text-base font-semibold">GLocation</span>
               </a>

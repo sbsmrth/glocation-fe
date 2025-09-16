@@ -1,6 +1,7 @@
 import { Suspense } from 'react';
 import { ProjectsTable } from './projects-table';
 import { ProjectsStatistics } from './projects-statistics';
+import { ProjectAnalysis } from './projects-analysis';
 
 const Projects = () => {
   return (
@@ -11,6 +12,7 @@ const Projects = () => {
       <Suspense fallback={<div>Cargando...</div>}>
         <ProjectsStatistics />
         <ProjectsTable />
+        <ProjectAnalysis />
       </Suspense>
     </div>
   );

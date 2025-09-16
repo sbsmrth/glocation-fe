@@ -47,3 +47,7 @@ export function createProject(payload: DtoCrearProyecto) {
     body: payload,
   });
 }
+
+export function getProjectsAnalysis() {
+  return fetcher<{ resumen: string }>(`${BASE_URL}/analisis`);
+}

@@ -1,5 +1,5 @@
 import { DataTable } from '../tables/data-table';
-import { getProjectsQueryOpts } from '@/features/projects/queryOptions/getProjectsQueryOptions';
+import { getProjectsQueryOpts } from '@/features/projects/queryOptions/projectsQueryOptions';
 import { useSuspenseQuery } from '@tanstack/react-query';
 import { columns } from '../tables/columns';
 import { CreateProjectDialog } from './create-project-dialog';

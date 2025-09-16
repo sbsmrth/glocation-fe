@@ -1,5 +1,5 @@
 import { useSuspenseQuery } from '@tanstack/react-query';
-import { getProjectsStatisticsQueryOpts } from '../queryOptions/getProjectsQueryOptions';
+import { getProjectsStatisticsQueryOpts } from '../queryOptions/projectsQueryOptions';
 import { ProjectsStatisticsCards } from './projects-statistics-cards';
 
 const ProjectsStatistics = () => {

@@ -1,4 +1,8 @@
-import { getProjects, getProjectsStatistics } from '@/lib/http';
+import {
+  getProjects,
+  getProjectsAnalysis,
+  getProjectsStatistics,
+} from '@/lib/http';
 import { queryOptions } from '@tanstack/react-query';
 
 export const getProjectsQueryOpts = ({
@@ -18,5 +22,12 @@ export const getProjectsStatisticsQueryOpts = () => {
   return queryOptions({
     queryKey: ['projects-aggregates'],
     queryFn: getProjectsStatistics,
+  });
+};
+
+export const getProjectsAnalysisQueryOpts = () => {
+  return queryOptions({
+    queryKey: ['projects-analysis'],
+    queryFn: getProjectsAnalysis,
   });
 };
