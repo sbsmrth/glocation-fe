@@ -1,69 +1,73 @@
-# React + TypeScript + Vite
+# 🌍 Frontend para la prueba de GLocation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto está desarrollado con tecnologías modernas de frontend para
+garantizar un rendimiento rápido, una interfaz limpia y una experiencia
+de usuario agradable.
 
-Currently, two official plugins are available:
+------------------------------------------------------------------------
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologías utilizadas
 
-## Expanding the ESLint configuration
+-   ⚛️ **React** -- Librería para construir interfaces de usuario.
+-   🎨 **shadcn/ui** -- Componentes estilizados y reutilizables.
+-   💨 **Tailwind CSS** -- Framework de utilidades CSS para un diseño
+    responsivo y elegante.
+-   🔄 **TanStack Query** -- Manejo avanzado de estados remotos y caché
+    de datos.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+------------------------------------------------------------------------
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📦 Instalación y configuración
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+1.  Clona este repositorio en tu máquina local:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+    ``` bash
+    git clone https://github.com/sbsmrth/glocation-fe.git
+    cd glocation-fe
+    ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+2.  Instala las dependencias necesarias:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+    ``` bash
+    npm install
+    ```
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+------------------------------------------------------------------------
+
+## 🖥️ Scripts disponibles
+
+En el directorio del proyecto puedes ejecutar:
+
+-   **`npm run dev`**\
+    Inicia la aplicación en modo desarrollo.\
+    Abre <http://localhost:5173> para verla en tu navegador.
+
+-   **`npm run build`**\
+    Genera una compilación optimizada para producción en la carpeta
+    `dist/`.
+
+-   **`npm run preview`**\
+    Sirve localmente la compilación de producción para probarla antes de
+    desplegar.
+
+------------------------------------------------------------------------
+
+## 🌐 Despliegue
+
+La aplicación puede desplegarse fácilmente en servicios como **Vercel,
+Netlify o AWS Amplify**.\
+El resultado de la compilación se encuentra en la carpeta `dist/`, lista
+para ser publicada.
+
+------------------------------------------------------------------------
+
+## 📖 Notas adicionales
+
+-   Asegúrate de tener **Node.js \>= 18** instalado.\
+-   Se recomienda usar **npm**, pero también puedes usar `pnpm` o
+    `yarn`.\
+-   Este proyecto sigue buenas prácticas de **componentización y manejo
+    de estado**.
+
+------------------------------------------------------------------------
+
