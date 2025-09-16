@@ -5,6 +5,7 @@ import { AppSidebar } from './shared/components/sidebar/app-sidebar';
 import { SiteHeader } from '@/shared/components/site-header';
 import { SidebarInset, SidebarProvider } from '@/components/ui/sidebar';
 import { Outlet } from 'react-router-dom';
+import { Toaster } from './components/ui/sonner';
 
 // import data from './Layout/data.json';
 
@@ -18,6 +19,7 @@ function App() {
         } as React.CSSProperties
       }
     >
+      <Toaster />
       <AppSidebar variant="floating" />
       <SidebarInset>
         <SiteHeader />

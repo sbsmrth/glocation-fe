@@ -1,10 +1,8 @@
 import * as React from 'react';
 import {
   IconChartBar,
-  IconDashboard,
   IconFolder,
   IconInnerShadowTop,
-  IconListDetails,
   IconSettings,
 } from '@tabler/icons-react';
 
@@ -28,11 +26,6 @@ const data = {
   },
   navMain: [
     {
-      title: 'Dashboard',
-      url: '/',
-      icon: IconDashboard,
-    },
-    {
       title: 'Gráficos',
       url: '/graficos',
       icon: IconChartBar,
@@ -41,11 +34,6 @@ const data = {
       title: 'Proyectos',
       url: '/proyectos',
       icon: IconFolder,
-    },
-    {
-      title: 'Analíticas',
-      url: '/analiticas',
-      icon: IconListDetails,
     },
   ],
 
